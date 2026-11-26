@@ -1,0 +1,120 @@
+Info: Starting: Create block symbol file (.bsf)
+Info: qsys-generate /cal/exterieurs/jwilches-25/SoC/juan-david-wilches-correa/Projet_Accélérateur/DE1-SoC/accelerator_system.qsys --block-symbol-file --output-directory=/cal/exterieurs/jwilches-25/SoC/juan-david-wilches-correa/Projet_Accélérateur/DE1-SoC/accelerator_system --family="Cyclone V" --part=5CSEMA5F31C6
+Progress: Loading DE1-SoC/accelerator_system.qsys
+Progress: Reading input file
+Progress: Adding avalon_accel_0 [avalon_accel 0.0]
+Progress: Parameterizing module avalon_accel_0
+Progress: Adding clk_0 [clock_source 21.1]
+Progress: Parameterizing module clk_0
+Progress: Adding jtag_uart_0 [altera_avalon_jtag_uart 21.1]
+Progress: Parameterizing module jtag_uart_0
+Progress: Adding nios2_gen2_0 [altera_nios2_gen2 21.1]
+Progress: Parameterizing module nios2_gen2_0
+Progress: Adding onchip_memory2_0 [altera_avalon_onchip_memory2 21.1]
+Progress: Parameterizing module onchip_memory2_0
+Progress: Adding timer_0 [altera_avalon_timer 21.1]
+Progress: Parameterizing module timer_0
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: accelerator_system.jtag_uart_0: JTAG UART IP input clock need to be at least double (2x) the operating frequency of JTAG TCK on board
+Info: qsys-generate succeeded.
+Info: Finished: Create block symbol file (.bsf)
+Info: 
+Info: Starting: Create HDL design files for synthesis
+Info: qsys-generate /cal/exterieurs/jwilches-25/SoC/juan-david-wilches-correa/Projet_Accélérateur/DE1-SoC/accelerator_system.qsys --synthesis=VERILOG --output-directory=/cal/exterieurs/jwilches-25/SoC/juan-david-wilches-correa/Projet_Accélérateur/DE1-SoC/accelerator_system/synthesis --family="Cyclone V" --part=5CSEMA5F31C6
+Progress: Loading DE1-SoC/accelerator_system.qsys
+Progress: Reading input file
+Progress: Adding avalon_accel_0 [avalon_accel 0.0]
+Progress: Parameterizing module avalon_accel_0
+Progress: Adding clk_0 [clock_source 21.1]
+Progress: Parameterizing module clk_0
+Progress: Adding jtag_uart_0 [altera_avalon_jtag_uart 21.1]
+Progress: Parameterizing module jtag_uart_0
+Progress: Adding nios2_gen2_0 [altera_nios2_gen2 21.1]
+Progress: Parameterizing module nios2_gen2_0
+Progress: Adding onchip_memory2_0 [altera_avalon_onchip_memory2 21.1]
+Progress: Parameterizing module onchip_memory2_0
+Progress: Adding timer_0 [altera_avalon_timer 21.1]
+Progress: Parameterizing module timer_0
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: accelerator_system.jtag_uart_0: JTAG UART IP input clock need to be at least double (2x) the operating frequency of JTAG TCK on board
+Info: accelerator_system: Generating accelerator_system "accelerator_system" for QUARTUS_SYNTH
+Info: avalon_accel_0: "accelerator_system" instantiated avalon_accel "avalon_accel_0"
+Info: jtag_uart_0: Starting RTL generation for module 'accelerator_system_jtag_uart_0'
+Info: jtag_uart_0:   Generation command is [exec /comelec/softs/opt/altera/altera21.1.1/quartus/linux64/perl/bin/perl -I /comelec/softs/opt/altera/altera21.1.1/quartus/linux64/perl/lib -I /comelec/softs/opt/altera/altera21.1.1/quartus/sopc_builder/bin/europa -I /comelec/softs/opt/altera/altera21.1.1/quartus/sopc_builder/bin -I /comelec/softs/opt/altera/altera21.1.1/quartus/../ip/altera/sopc_builder_ip/common -I /comelec/softs/opt/altera/altera21.1.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_jtag_uart -- /comelec/softs/opt/altera/altera21.1.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_jtag_uart/generate_rtl.pl --name=accelerator_system_jtag_uart_0 --dir=/tmp/alt0625_5512066162813253347.dir/0004_jtag_uart_0_gen/ --quartus_dir=/comelec/softs/opt/altera/altera21.1.1/quartus --verilog --config=/tmp/alt0625_5512066162813253347.dir/0004_jtag_uart_0_gen//accelerator_system_jtag_uart_0_component_configuration.pl  --do_build_sim=0  ]
+Info: jtag_uart_0: Done RTL generation for module 'accelerator_system_jtag_uart_0'
+Info: jtag_uart_0: "accelerator_system" instantiated altera_avalon_jtag_uart "jtag_uart_0"
+Info: nios2_gen2_0: "accelerator_system" instantiated altera_nios2_gen2 "nios2_gen2_0"
+Info: onchip_memory2_0: Starting RTL generation for module 'accelerator_system_onchip_memory2_0'
+Info: onchip_memory2_0:   Generation command is [exec /comelec/softs/opt/altera/altera21.1.1/quartus/linux64/perl/bin/perl -I /comelec/softs/opt/altera/altera21.1.1/quartus/linux64/perl/lib -I /comelec/softs/opt/altera/altera21.1.1/quartus/sopc_builder/bin/europa -I /comelec/softs/opt/altera/altera21.1.1/quartus/sopc_builder/bin -I /comelec/softs/opt/altera/altera21.1.1/quartus/../ip/altera/sopc_builder_ip/common -I /comelec/softs/opt/altera/altera21.1.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2 -- /comelec/softs/opt/altera/altera21.1.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_onchip_memory2/generate_rtl.pl --name=accelerator_system_onchip_memory2_0 --dir=/tmp/alt0625_5512066162813253347.dir/0005_onchip_memory2_0_gen/ --quartus_dir=/comelec/softs/opt/altera/altera21.1.1/quartus --verilog --config=/tmp/alt0625_5512066162813253347.dir/0005_onchip_memory2_0_gen//accelerator_system_onchip_memory2_0_component_configuration.pl  --do_build_sim=0  ]
+Info: onchip_memory2_0: Done RTL generation for module 'accelerator_system_onchip_memory2_0'
+Info: onchip_memory2_0: "accelerator_system" instantiated altera_avalon_onchip_memory2 "onchip_memory2_0"
+Info: timer_0: Starting RTL generation for module 'accelerator_system_timer_0'
+Info: timer_0:   Generation command is [exec /comelec/softs/opt/altera/altera21.1.1/quartus/linux64//perl/bin/perl -I /comelec/softs/opt/altera/altera21.1.1/quartus/linux64//perl/lib -I /comelec/softs/opt/altera/altera21.1.1/quartus/sopc_builder/bin/europa -I /comelec/softs/opt/altera/altera21.1.1/quartus/sopc_builder/bin -I /comelec/softs/opt/altera/altera21.1.1/quartus/../ip/altera/sopc_builder_ip/common -I /comelec/softs/opt/altera/altera21.1.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_timer -- /comelec/softs/opt/altera/altera21.1.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_timer/generate_rtl.pl --name=accelerator_system_timer_0 --dir=/tmp/alt0625_5512066162813253347.dir/0006_timer_0_gen/ --quartus_dir=/comelec/softs/opt/altera/altera21.1.1/quartus --verilog --config=/tmp/alt0625_5512066162813253347.dir/0006_timer_0_gen//accelerator_system_timer_0_component_configuration.pl  --do_build_sim=0  ]
+Info: timer_0: Done RTL generation for module 'accelerator_system_timer_0'
+Info: timer_0: "accelerator_system" instantiated altera_avalon_timer "timer_0"
+Info: avalon_st_adapter: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_001: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_002: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_003: Inserting error_adapter: error_adapter_0
+Info: avalon_st_adapter_004: Inserting error_adapter: error_adapter_0
+Info: mm_interconnect_0: "accelerator_system" instantiated altera_mm_interconnect "mm_interconnect_0"
+Info: irq_mapper: "accelerator_system" instantiated altera_irq_mapper "irq_mapper"
+Info: rst_controller: "accelerator_system" instantiated altera_reset_controller "rst_controller"
+Info: cpu: Starting RTL generation for module 'accelerator_system_nios2_gen2_0_cpu'
+Info: cpu:   Generation command is [exec /comelec/softs/opt/altera/altera21.1.1/quartus/linux64//perl/bin/perl -I /comelec/softs/opt/altera/altera21.1.1/quartus/linux64//perl/lib -I /comelec/softs/opt/altera/altera21.1.1/quartus/sopc_builder/bin/europa -I /comelec/softs/opt/altera/altera21.1.1/quartus/sopc_builder/bin -I /comelec/softs/opt/altera/altera21.1.1/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/cpu_lib -I /comelec/softs/opt/altera/altera21.1.1/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/nios_lib -I /comelec/softs/opt/altera/altera21.1.1/quartus/../ip/altera/nios2_ip/altera_nios2_gen2 -I /comelec/softs/opt/altera/altera21.1.1/quartus/../ip/altera/nios2_ip/altera_nios2_gen2 -- /comelec/softs/opt/altera/altera21.1.1/quartus/../ip/altera/nios2_ip/altera_nios2_gen2/generate_rtl.pl --name=accelerator_system_nios2_gen2_0_cpu --dir=/tmp/alt0625_5512066162813253347.dir/0009_cpu_gen/ --quartus_bindir=/comelec/softs/opt/altera/altera21.1.1/quartus/linux64/ --verilog --config=/tmp/alt0625_5512066162813253347.dir/0009_cpu_gen//accelerator_system_nios2_gen2_0_cpu_processor_configuration.pl  --do_build_sim=0  ]
+Info: cpu: # 2026.06.21 18:37:47 (*) Starting Nios II generation
+Info: cpu: # 2026.06.21 18:37:47 (*)   Elaborating CPU configuration settings
+Info: cpu: # 2026.06.21 18:37:47 (*)   Creating all objects for CPU
+Info: cpu: # 2026.06.21 18:37:47 (*)     Testbench
+Info: cpu: # 2026.06.21 18:37:47 (*)     Instruction decoding
+Info: cpu: # 2026.06.21 18:37:47 (*)       Instruction fields
+Info: cpu: # 2026.06.21 18:37:47 (*)       Instruction decodes
+Info: cpu: # 2026.06.21 18:37:47 (*)       Signals for RTL simulation waveforms
+Info: cpu: # 2026.06.21 18:37:47 (*)       Instruction controls
+Info: cpu: # 2026.06.21 18:37:47 (*)     Pipeline frontend
+Info: cpu: # 2026.06.21 18:37:47 (*)     Pipeline backend
+Info: cpu: # 2026.06.21 18:37:48 (*)   Generating RTL from CPU objects
+Info: cpu: # 2026.06.21 18:37:48 (*)   Creating plain-text RTL
+Info: cpu: # 2026.06.21 18:37:48 (*) Done Nios II generation
+Info: cpu: Done RTL generation for module 'accelerator_system_nios2_gen2_0_cpu'
+Info: cpu: "nios2_gen2_0" instantiated altera_nios2_gen2_unit "cpu"
+Info: avalon_accel_0_avalon_m_translator: "mm_interconnect_0" instantiated altera_merlin_master_translator "avalon_accel_0_avalon_m_translator"
+Info: onchip_memory2_0_s1_translator: "mm_interconnect_0" instantiated altera_merlin_slave_translator "onchip_memory2_0_s1_translator"
+Info: avalon_accel_0_avalon_m_agent: "mm_interconnect_0" instantiated altera_merlin_master_agent "avalon_accel_0_avalon_m_agent"
+Info: onchip_memory2_0_s1_agent: "mm_interconnect_0" instantiated altera_merlin_slave_agent "onchip_memory2_0_s1_agent"
+Info: onchip_memory2_0_s1_agent_rsp_fifo: "mm_interconnect_0" instantiated altera_avalon_sc_fifo "onchip_memory2_0_s1_agent_rsp_fifo"
+Info: router: "mm_interconnect_0" instantiated altera_merlin_router "router"
+Info: router_001: "mm_interconnect_0" instantiated altera_merlin_router "router_001"
+Info: router_002: "mm_interconnect_0" instantiated altera_merlin_router "router_002"
+Info: router_003: "mm_interconnect_0" instantiated altera_merlin_router "router_003"
+Info: router_004: "mm_interconnect_0" instantiated altera_merlin_router "router_004"
+Info: router_005: "mm_interconnect_0" instantiated altera_merlin_router "router_005"
+Info: nios2_gen2_0_data_master_limiter: "mm_interconnect_0" instantiated altera_merlin_traffic_limiter "nios2_gen2_0_data_master_limiter"
+Info: Reusing file /cal/exterieurs/jwilches-25/SoC/juan-david-wilches-correa/Projet_Accélérateur/DE1-SoC/accelerator_system/synthesis/submodules/altera_avalon_sc_fifo.v
+Info: cmd_demux: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "cmd_demux"
+Info: cmd_demux_001: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "cmd_demux_001"
+Info: cmd_demux_002: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "cmd_demux_002"
+Info: cmd_mux: "mm_interconnect_0" instantiated altera_merlin_multiplexer "cmd_mux"
+Info: cmd_mux_001: "mm_interconnect_0" instantiated altera_merlin_multiplexer "cmd_mux_001"
+Info: Reusing file /cal/exterieurs/jwilches-25/SoC/juan-david-wilches-correa/Projet_Accélérateur/DE1-SoC/accelerator_system/synthesis/submodules/altera_merlin_arbitrator.sv
+Info: cmd_mux_002: "mm_interconnect_0" instantiated altera_merlin_multiplexer "cmd_mux_002"
+Info: Reusing file /cal/exterieurs/jwilches-25/SoC/juan-david-wilches-correa/Projet_Accélérateur/DE1-SoC/accelerator_system/synthesis/submodules/altera_merlin_arbitrator.sv
+Info: rsp_demux: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "rsp_demux"
+Info: rsp_demux_001: "mm_interconnect_0" instantiated altera_merlin_demultiplexer "rsp_demux_001"
+Info: rsp_mux: "mm_interconnect_0" instantiated altera_merlin_multiplexer "rsp_mux"
+Info: Reusing file /cal/exterieurs/jwilches-25/SoC/juan-david-wilches-correa/Projet_Accélérateur/DE1-SoC/accelerator_system/synthesis/submodules/altera_merlin_arbitrator.sv
+Info: rsp_mux_001: "mm_interconnect_0" instantiated altera_merlin_multiplexer "rsp_mux_001"
+Info: Reusing file /cal/exterieurs/jwilches-25/SoC/juan-david-wilches-correa/Projet_Accélérateur/DE1-SoC/accelerator_system/synthesis/submodules/altera_merlin_arbitrator.sv
+Info: rsp_mux_002: "mm_interconnect_0" instantiated altera_merlin_multiplexer "rsp_mux_002"
+Info: Reusing file /cal/exterieurs/jwilches-25/SoC/juan-david-wilches-correa/Projet_Accélérateur/DE1-SoC/accelerator_system/synthesis/submodules/altera_merlin_arbitrator.sv
+Info: avalon_st_adapter: "mm_interconnect_0" instantiated altera_avalon_st_adapter "avalon_st_adapter"
+Info: error_adapter_0: "avalon_st_adapter" instantiated error_adapter "error_adapter_0"
+Info: accelerator_system: Done "accelerator_system" with 35 modules, 61 files
+Info: qsys-generate succeeded.
+Info: Finished: Create HDL design files for synthesis

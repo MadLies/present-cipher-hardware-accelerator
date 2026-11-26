@@ -1,0 +1,11 @@
++incdir+.
++incdir+./present_src
+
+./present_src/present_pkg.sv
+./present_src/SBox.sv
+./present_src/present_ctrl.sv
+./present_src/present_dp.sv
+./present_src/present.sv
+
+./avalon_accel.sv
+./tb_avalon_accel.sv
